@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Benedek Sebők – Apps and games</title>
+<meta name="description" content="Apps and games for macOS, Windows, Android and the browser.">
+<meta name="color-scheme" content="light dark">
+<meta property="og:title" content="Benedek Sebők – Apps and games">
+<meta property="og:description" content="Apps and games for macOS, Windows, Android and the browser.">
+<meta property="og:image" content="https://benedeksebok.github.io/projects/assets/hero.webp">
+<link rel="icon" type="image/webp" href="assets/icons/games.webp">
+<style>
+:root{--bg:#f4f5f9;--card:#fff;--text:#14172b;--muted:#5b6078;--btn:#e6e8f0;--line:#dfe2ec;--blue:#0a63f0}
+@media (prefers-color-scheme:dark){:root{--bg:#0a0c18;--card:#151829;--text:#f1f3ff;--muted:#a3a9c4;--btn:#2a2f47;--line:#242941}}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--text);font:17px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+:focus-visible{outline:3px solid #5b9bff;outline-offset:3px;border-radius:8px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+.hero{background:linear-gradient(90deg,#0b1030 30%,#0b1030cc 46%,#0b103000 70%),#0b1030 url(assets/hero-art.webp) right center/cover;color:#fff}
+.hero .wrap{min-height:min(500px,62vh);display:flex;flex-direction:column;justify-content:center;padding-top:56px;padding-bottom:56px}
+h1{font-size:clamp(46px,7vw,84px);line-height:1.02;letter-spacing:-.035em;font-weight:780}
+.hero p{font-size:clamp(19px,2.2vw,25px);line-height:1.38;color:#dfe4ff;max-width:17em;margin-top:20px}
+.shelf{display:flex;justify-content:space-between;gap:8px;padding-top:28px;overflow-x:auto;scrollbar-width:none}
+.shelf::-webkit-scrollbar{display:none}
+.shelf a{flex:0 0 86px;display:flex;flex-direction:column;align-items:center;gap:6px;padding:4px 0;font-size:13px;color:var(--muted);text-decoration:none;white-space:nowrap}
+.shelf a:hover{color:var(--text)}
+.shelf img{transition:transform .18s}
+.shelf a:hover img{transform:translateY(-3px)}
+h2{font-size:32px;letter-spacing:-.02em;line-height:1.2;margin:52px 0 20px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:26px;padding:10px 10px 20px;display:flex;flex-direction:column;scroll-margin-top:20px}
+.card.wide{grid-column:1/-1}
+.card:target{border-color:var(--blue);box-shadow:0 0 0 2px var(--blue)}
+.card h3 img{width:100%;border-radius:17px}
+.desc{margin:16px 12px 0}
+.meta{margin:4px 12px 16px;font-size:14px;color:var(--muted)}
+.actions{margin:auto 12px 0;display:flex;flex-wrap:wrap;gap:8px}
+.btn{background:var(--btn);border-radius:99px;padding:9px 18px;font-size:15px;font-weight:650;text-decoration:none;transition:filter .15s}
+.btn:hover{filter:brightness(1.1)}
+.btn.main{background:var(--blue);color:#fff}
+.btn.try{background:#6a3df0;color:#fff}
+footer{margin-top:56px;padding:28px 0 44px;border-top:1px solid var(--line);font-size:15px;color:var(--muted);display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
+@media (max-width:700px){
+  .hero{background:linear-gradient(180deg,#0b1030 38%,#0b1030b3 58%,#0b103000 85%),#0b1030 url(assets/hero-art.webp) 88% bottom/auto 62% no-repeat}
+  .hero .wrap{min-height:470px;justify-content:flex-start;padding-top:44px}
+  .grid{grid-template-columns:minmax(0,1fr);gap:18px}
+  h2{font-size:27px;margin-top:40px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <h1>Benedek<br>Sebők</h1>
+    <p>Apps and games for macOS, Windows, Android and the browser.</p>
+  </div>
+</header>
+<main class="wrap">
+  <nav class="shelf" aria-label="Jump to an app">
+    <a href="#benedisk"><img src="assets/icons/benedisk.webp" width="64" height="64" alt=""><span>BeneDisk</span></a>
+    <a href="#beneview"><img src="assets/icons/beneview.webp" width="64" height="64" alt=""><span>BeneView</span></a>
+    <a href="#benescreen"><img src="assets/icons/benescreen.webp" width="64" height="64" alt=""><span>BeneScreen</span></a>
+    <a href="#benenote"><img src="assets/icons/benenote.webp" width="64" height="64" alt=""><span>BeneNote++</span></a>
+    <a href="#idojaras"><img src="assets/icons/idojaras.webp" width="64" height="64" alt=""><span>Weather</span></a>
+    <a href="#webserver"><img src="assets/icons/webserver.webp" width="64" height="64" alt=""><span>Webserver</span></a>
+    <a href="#vagolap"><img src="assets/icons/vagolap.webp" width="64" height="64" alt=""><span>Clipboard</span></a>
+    <a href="#north_and_south"><img src="assets/icons/north_and_south.webp" width="64" height="64" alt=""><span>North &amp; South</span></a>
+    <a href="#gellert"><img src="assets/icons/gellert.webp" width="64" height="64" alt=""><span>Gellert</span></a>
+    <a href="#games"><img src="assets/icons/games.webp" width="64" height="64" alt=""><span>Games</span></a>
+    <a href="#stars"><img src="assets/icons/stars.webp" width="64" height="64" alt=""><span>Stars</span></a>
+  </nav>
+  <h2>Apps</h2>
+  <div class="grid">
+    <article class="card wide" id="benedisk">
+      <h3><a href="https://github.com/benedeksebok/benedisk/releases/latest"><img src="assets/cards/benedisk.webp" width="2000" height="920" alt="BeneDisk – File manager"></a></h3>
+      <p class="desc">A dual-pane file manager that combines the best of Finder and Total Commander.</p>
+      <p class="meta">macOS · .dmg</p>
+      <div class="actions">
+        <a class="btn main" href="https://github.com/benedeksebok/benedisk/releases/latest" aria-label="Download BeneDisk">Download</a>
+        <a class="btn" href="https://github.com/benedeksebok/benedisk" aria-label="BeneDisk source code">Source code</a>
+      </div>
+    </article>
+    <article class="card" id="beneview">
+      <h3><a href="https://github.com/benedeksebok/beneview/releases/latest"><img src="assets/cards/beneview.webp" width="1200" height="860" loading="lazy" alt="BeneView – Image viewer"></a></h3>
+      <p class="desc">An image viewer with a simple built-in editor.</p>
+      <p class="meta">macOS · .dmg</p>
+      <div class="actions">
+        <a class="btn main" href="https://github.com/benedeksebok/beneview/releases/latest" aria-label="Download BeneView">Download</a>
+        <a class="btn" href="https://github.com/benedeksebok/beneview" aria-label="BeneView source code">Source code</a>
+      </div>
+    </article>
+    <article class="card" id="benescreen">
+      <h3><a href="https://github.com/benedeksebok/benescreen/releases/latest"><img src="assets/cards/benescreen.webp" width="1200" height="860" loading="lazy" alt="BeneScreen – Screenshots and annotation"></a></h3>
+      <p class="desc">Capture and mark up screenshots with arrows, highlights, numbered steps and pixelation.</p>
+      <p class="meta">macOS · .dmg</p>
+      <div class="actions">
+        <a class="btn main" href="https://github.com/benedeksebok/benescreen/releases/latest" aria-label="Download BeneScreen">Download</a>
+        <a class="btn" href="https://github.com/benedeksebok/benescreen" aria-label="BeneScreen source code">Source code</a>
+      </div>
+    </article>
+    <article class="card" id="benenote">
+      <h3><a href="https://github.com/benedeksebok/benenote/releases/latest"><img src="assets/cards/benenote.webp" width="1200" height="860" loading="lazy" alt="BeneNote++ – Text editor"></a></h3>
+      <p class="desc">A tabbed text editor with syntax highlighting that keeps even your unsaved text.</p>
+      <p class="meta">macOS · .dmg</p>
+      <div class="actions">
+        <a class="btn main" href="https://github.com/benedeksebok/benenote/releases/latest" aria-label="Download BeneNote++">Download</a>
+        <a class="btn" href="https://github.com/benedeksebok/benenote" aria-label="BeneNote++ source code">Source code</a>
+      </div>
+    </article>
+    <article class="card" id="idojaras">
+      <h3><a href="https://github.com/benedeksebok/idojaras/releases/latest"><img src="assets/cards/idojaras.webp" width="1200" height="860" loading="lazy" alt="Weather – Weather forecast"></a></h3>
+      <p class="desc">A weather app for Android and the browser.</p>
+      <p class="meta">Android, web · .apk · Hungarian interface</p>
+      <div class="actions">
+        <a class="btn main" href="https://github.com/benedeksebok/idojaras/releases/latest" aria-label="Download Weather">Download</a>
+        <a class="btn try" href="https://benedeksebok.github.io/idojaras/" aria-label="Try Weather in the browser">Try it</a>
+        <a class="btn" href="https://github.com/benedeksebok/idojaras" aria-label="Weather source code">Source code</a>
+      </div>
+    </article>
+    <article class="card" id="webserver">
+      <h3><a href="https://github.com/benedeksebok/webserver/releases/latest"><img src="assets/cards/webserver.webp" width="1200" height="860" loading="lazy" alt="Webserver – HTTP file server"></a></h3>
+      <p class="desc">A simple file server with a graphical interface and video streaming.</p>
+      <p class="meta">Windows · .exe · Hungarian interface</p>
+      <div class="actions">
+        <a class="btn main" href="https://github.com/benedeksebok/webserver/releases/latest" aria-label="Download Webserver">Download</a>
+        <a class="btn" href="https://github.com/benedeksebok/webserver" aria-label="Webserver source code">Source code</a>
+      </div>
+    </article>
+    <article class="card" id="vagolap">
+      <h3><a href="https://github.com/benedeksebok/vagolap/releases/latest"><img src="assets/cards/vagolap.webp" width="1200" height="860" loading="lazy" alt="Clipboard – Clipboard manager"></a></h3>
+      <p class="desc">A clipboard history app for Windows.</p>
+      <p class="meta">Windows · .bat · Hungarian interface</p>
+      <div class="actions">
+        <a class="btn main" href="https://github.com/benedeksebok/vagolap/releases/latest" aria-label="Download Clipboard">Download</a>
+        <a class="btn" href="https://github.com/benedeksebok/vagolap" aria-label="Clipboard source code">Source code</a>
+      </div>
+    </article>
+  </div>
+  <h2>Games and entertainment</h2>
+  <div class="grid">
+    <article class="card" id="north_and_south">
+      <h3><a href="https://github.com/benedeksebok/north_and_south/releases/latest"><img src="assets/cards/north_and_south.webp" width="1200" height="860" loading="lazy" alt="North &amp; South – Retro strategy"></a></h3>
+      <p class="desc">A classic retro video game reimagined, with a campaign map, battles and a wagon chase.</p>
+      <p class="meta">Windows, macOS</p>
+      <div class="actions">
+        <a class="btn main" href="https://github.com/benedeksebok/north_and_south/releases/latest" aria-label="Download North &amp; South">Download</a>
+        <a class="btn" href="https://github.com/benedeksebok/north_and_south" aria-label="North &amp; South source code">Source code</a>
+      </div>
+    </article>
+    <article class="card" id="gellert">
+      <h3><a href="https://github.com/benedeksebok/gellert/releases/latest"><img src="assets/cards/gellert.webp" width="1200" height="860" loading="lazy" alt="Gellert – Tank action game"></a></h3>
+      <p class="desc">A tank battle for two players, or up to four on a local network.</p>
+      <p class="meta">Windows, macOS</p>
+      <div class="actions">
+        <a class="btn main" href="https://github.com/benedeksebok/gellert/releases/latest" aria-label="Download Gellert">Download</a>
+        <a class="btn" href="https://github.com/benedeksebok/gellert" aria-label="Gellert source code">Source code</a>
+      </div>
+    </article>
+    <article class="card" id="games">
+      <h3><a href="https://benedeksebok.github.io/games/"><img src="assets/cards/games.webp" width="1200" height="860" loading="lazy" alt="Games – Retro game collection"></a></h3>
+      <p class="desc">Remastered retro games, playable right in the browser.</p>
+      <p class="meta">Browser</p>
+      <div class="actions">
+        <a class="btn main" href="https://benedeksebok.github.io/games/" aria-label="Play Games">Play</a>
+        <a class="btn" href="https://github.com/benedeksebok/games" aria-label="Games source code">Source code</a>
+      </div>
+    </article>
+    <article class="card" id="stars">
+      <h3><a href="https://github.com/benedeksebok/stars-screensaver/releases/latest"><img src="assets/cards/stars.webp" width="1200" height="860" loading="lazy" alt="Stars Screensaver – Screensaver"></a></h3>
+      <p class="desc">A modern 3D starfield screensaver.</p>
+      <p class="meta">Windows, macOS · .scr, .exe</p>
+      <div class="actions">
+        <a class="btn main" href="https://github.com/benedeksebok/stars-screensaver/releases/latest" aria-label="Download Stars Screensaver">Download</a>
+        <a class="btn" href="https://github.com/benedeksebok/stars-screensaver" aria-label="Stars Screensaver source code">Source code</a>
+      </div>
+    </article>
+  </div>
+  <footer>
+    <span>Download links always point to the latest release.</span>
+    <a href="https://github.com/benedeksebok/?tab=repositories">All projects on GitHub</a>
+  </footer>
+</main>
+</body>
+</html>
