@@ -3,6 +3,10 @@
 </p>
 
 <p align="center">
+<a href="https://benedeksebok.github.io/projects/"><b>🌐 Visit the website: benedeksebok.github.io/projects</b></a>
+</p>
+
+<p align="center">
 <a href="#benedisk"><img src="assets/icons/benedisk.webp" width="68" alt="BeneDisk" title="BeneDisk"></a>
 <a href="#beneview"><img src="assets/icons/beneview.webp" width="68" alt="BeneView" title="BeneView"></a>
 <a href="#benescreen"><img src="assets/icons/benescreen.webp" width="68" alt="BeneScreen" title="BeneScreen"></a>
@@ -95,7 +99,7 @@
 <td width="50%" valign="top">
 <a id="games" href="https://benedeksebok.github.io/games/"><img src="assets/cards/games.webp" alt="Games – Retro game collection"></a>
 <p><b>Games</b><br>Remastered retro games, playable right in the browser.<br><sub>Browser</sub></p>
-<p><a href="https://benedeksebok.github.io/games/"><img src="assets/buttons/play.webp" height="34" alt="Play Games in the browser"></a> <a href="https://github.com/benedeksebok/games"><img src="assets/buttons/source.webp" height="34" alt="Games source code"></a></p>
+<p><a href="https://benedeksebok.github.io/games/game_wall.html><img src="assets/buttons/play.webp" height="34" alt="Play Games in the browser"></a> <a href="https://github.com/benedeksebok/games"><img src="assets/buttons/source.webp" height="34" alt="Games source code"></a></p>
 </td>
 <td width="50%" valign="top">
 <a id="stars" href="https://github.com/benedeksebok/stars-screensaver/releases/latest"><img src="assets/cards/stars.webp" alt="Stars Screensaver – Screensaver"></a>
