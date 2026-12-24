@@ -17,6 +17,7 @@
 <a href="#north_and_south"><img src="assets/icons/north_and_south.webp" width="68" alt="North &amp; South" title="North &amp; South"></a>
 <a href="#gellert"><img src="assets/icons/gellert.webp" width="68" alt="Gellert" title="Gellert"></a>
 <a href="#games"><img src="assets/icons/games.webp" width="68" alt="Games" title="Games"></a>
+<a href="#melyaram"><img src="assets/icons/melyaram.webp" width="68" alt="Mélyáram Pinball" title="Mélyáram Pinball"></a>
 <a href="#stars"><img src="assets/icons/stars.webp" width="68" alt="Stars Screensaver" title="Stars Screensaver"></a>
 </p>
 
@@ -99,12 +100,22 @@
 <td width="50%" valign="top">
 <a id="games" href="https://benedeksebok.github.io/games/"><img src="assets/cards/games.webp" alt="Games – Retro game collection"></a>
 <p><b>Games</b><br>Remastered retro games, playable right in the browser.<br><sub>Browser</sub></p>
-<p><a href="https://benedeksebok.github.io/games/game_wall.html><img src="assets/buttons/play.webp" height="34" alt="Play Games in the browser"></a> <a href="https://github.com/benedeksebok/games"><img src="assets/buttons/source.webp" height="34" alt="Games source code"></a></p>
+<p><a href="https://benedeksebok.github.io/games/game_wall.html"><img src="assets/buttons/play.webp" height="34" alt="Play Games in the browser"></a> <a href="https://github.com/benedeksebok/games"><img src="assets/buttons/source.webp" height="34" alt="Games source code"></a></p>
 </td>
 <td width="50%" valign="top">
 <a id="stars" href="https://github.com/benedeksebok/stars-screensaver/releases/latest"><img src="assets/cards/stars.webp" alt="Stars Screensaver – Screensaver"></a>
 <p><b>Stars Screensaver</b><br>A modern 3D starfield screensaver.<br><sub>Windows, macOS · .scr, .exe</sub></p>
 <p><a href="https://github.com/benedeksebok/stars-screensaver/releases/latest"><img src="assets/buttons/download.webp" height="34" alt="Download Stars Screensaver"></a> <a href="https://github.com/benedeksebok/stars-screensaver"><img src="assets/buttons/source.webp" height="34" alt="Stars Screensaver source code"></a></p>
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="100%" valign="top">
+<a id="melyaram" href="https://benedeksebok.github.io/games/Melyaram/"><img src="assets/cards/melyaram.webp" alt="Mélyáram Pinball – Six-table pinball"></a>
+<p><b>Mélyáram Pinball</b><br>An original pinball game in the spirit of the 90s, with six themed tables, missions and multiball.<br><sub>Browser · Hungarian interface</sub></p>
+<p><a href="https://benedeksebok.github.io/games/Melyaram/"><img src="assets/buttons/play.webp" height="34" alt="Play Mélyáram Pinball in the browser"></a> <a href="https://github.com/benedeksebok/games"><img src="assets/buttons/source.webp" height="34" alt="Mélyáram Pinball source code"></a></p>
 </td>
 </tr>
 </table>
