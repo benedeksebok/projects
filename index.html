@@ -14,7 +14,7 @@
 :root{--bg:#f4f5f9;--card:#fff;--text:#14172b;--muted:#5b6078;--btn:#e6e8f0;--line:#dfe2ec;--blue:#0a63f0}
 @media (prefers-color-scheme:dark){:root{--bg:#0a0c18;--card:#151829;--text:#f1f3ff;--muted:#a3a9c4;--btn:#2a2f47;--line:#242941}}
 *{box-sizing:border-box;margin:0}
-html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+html{scroll-behavior:smooth;scroll-padding-top:72px;-webkit-text-size-adjust:100%}
 body{background:var(--bg);color:var(--text);font:17px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
 img{display:block;max-width:100%;height:auto}
 a{color:inherit}
@@ -24,12 +24,19 @@ a{color:inherit}
 .hero .wrap{min-height:min(500px,62vh);display:flex;flex-direction:column;justify-content:center;padding-top:56px;padding-bottom:56px}
 h1{font-size:clamp(46px,7vw,84px);line-height:1.02;letter-spacing:-.035em;font-weight:780}
 .hero p{font-size:clamp(19px,2.2vw,25px);line-height:1.38;color:#dfe4ff;max-width:17em;margin-top:20px}
-.shelf{display:flex;justify-content:space-between;padding-top:28px;overflow-x:auto;scrollbar-width:none}
+.shelf-bar{position:sticky;top:0;z-index:10;height:126px;pointer-events:none}
+.shelf-bg{pointer-events:auto;border-bottom:1px solid transparent;transition:background-color .2s,border-color .2s}
+.shelf{display:flex;justify-content:space-between;padding-top:28px;overflow-x:auto;scrollbar-width:none;transition:padding .2s}
 .shelf::-webkit-scrollbar{display:none}
 .shelf a{flex:0 0 82px;display:flex;flex-direction:column;align-items:center;gap:6px;padding:4px 0;font-size:13px;color:var(--muted);text-decoration:none;white-space:nowrap}
 .shelf a:hover{color:var(--text)}
-.shelf img{transition:transform .18s}
+.shelf img{width:64px;height:64px;transition:transform .18s,width .2s,height .2s}
 .shelf a:hover img{transform:translateY(-3px)}
+@media (prefers-color-scheme:dark){.shelf .dark{--e:#ffffff40;filter:drop-shadow(1px 0 var(--e)) drop-shadow(-1px 0 var(--e)) drop-shadow(0 1px var(--e)) drop-shadow(0 -1px var(--e))}}
+.stuck .shelf-bg{background:var(--bg);border-color:var(--line)}
+.stuck .shelf{padding-top:4px}
+.stuck .shelf a{gap:2px;font-size:12px}
+.stuck .shelf img{width:34px;height:34px}
 h2{font-size:32px;letter-spacing:-.02em;line-height:1.2;margin:52px 0 20px}
 .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
 .card{background:var(--card);border:1px solid var(--line);border-radius:26px;padding:10px 10px 20px;display:flex;flex-direction:column;scroll-margin-top:20px}
@@ -60,12 +67,12 @@ footer{margin-top:56px;padding:28px 0 44px;border-top:1px solid var(--line);font
     <p>Apps and games for macOS, Windows, Android and the browser.</p>
   </div>
 </header>
-<main class="wrap">
-  <nav class="shelf" aria-label="Jump to an app">
-    <a href="#benedisk"><img src="assets/icons/benedisk.webp" width="64" height="64" alt=""><span>BeneDisk</span></a>
-    <a href="#beneview"><img src="assets/icons/beneview.webp" width="64" height="64" alt=""><span>BeneView</span></a>
+<nav class="shelf-bar" aria-label="Jump to an app">
+  <div class="shelf-bg"><div class="wrap shelf">
+    <a href="#benedisk"><img class="dark" src="assets/icons/benedisk.webp" width="64" height="64" alt=""><span>BeneDisk</span></a>
+    <a href="#beneview"><img class="dark" src="assets/icons/beneview.webp" width="64" height="64" alt=""><span>BeneView</span></a>
     <a href="#benescreen"><img src="assets/icons/benescreen.webp" width="64" height="64" alt=""><span>BeneScreen</span></a>
-    <a href="#benenote"><img src="assets/icons/benenote.webp" width="64" height="64" alt=""><span>BeneNote++</span></a>
+    <a href="#benenote"><img class="dark" src="assets/icons/benenote.webp" width="64" height="64" alt=""><span>BeneNote++</span></a>
     <a href="#idojaras"><img src="assets/icons/idojaras.webp" width="64" height="64" alt=""><span>Weather</span></a>
     <a href="#webserver"><img src="assets/icons/webserver.webp" width="64" height="64" alt=""><span>Webserver</span></a>
     <a href="#vagolap"><img src="assets/icons/vagolap.webp" width="64" height="64" alt=""><span>Clipboard</span></a>
@@ -74,8 +81,10 @@ footer{margin-top:56px;padding:28px 0 44px;border-top:1px solid var(--line);font
     <a href="#gellert"><img src="assets/icons/gellert.webp" width="64" height="64" alt=""><span>Gellert</span></a>
     <a href="#games"><img src="assets/icons/games.webp" width="64" height="64" alt=""><span>Games</span></a>
     <a href="#melyaram"><img src="assets/icons/melyaram.webp" width="64" height="64" alt=""><span>Mélyáram</span></a>
-    <a href="#stars"><img src="assets/icons/stars.webp" width="64" height="64" alt=""><span>Stars</span></a>
-  </nav>
+    <a href="#stars"><img class="dark" src="assets/icons/stars.webp" width="64" height="64" alt=""><span>Stars</span></a>
+  </div></div>
+</nav>
+<main class="wrap">
   <h2>Apps</h2>
   <div class="grid">
     <article class="card wide" id="benedisk">
@@ -206,5 +215,9 @@ footer{margin-top:56px;padding:28px 0 44px;border-top:1px solid var(--line);font
     <a href="https://github.com/benedeksebok/?tab=repositories" target="_blank" rel="noopener">All projects on GitHub</a>
   </footer>
 </main>
+<script>
+// Shrink the icon bar once the hero has scrolled out of view
+new IntersectionObserver(([e])=>document.querySelector('.shelf-bar').classList.toggle('stuck',!e.isIntersecting)).observe(document.querySelector('.hero'));
+</script>
 </body>
 </html>
