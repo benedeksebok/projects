@@ -14,6 +14,7 @@
 <a href="#idojaras"><img src="assets/icons/idojaras.webp" width="68" alt="Weather" title="Weather"></a>
 <a href="#webserver"><img src="assets/icons/webserver.webp" width="68" alt="Webserver" title="Webserver"></a>
 <a href="#vagolap"><img src="assets/icons/vagolap.webp" width="68" alt="Clipboard" title="Clipboard"></a>
+<a href="#barazda"><img src="assets/icons/barazda.webp" width="68" alt="Barázda" title="Barázda"></a>
 <a href="#north_and_south"><img src="assets/icons/north_and_south.webp" width="68" alt="North &amp; South" title="North &amp; South"></a>
 <a href="#gellert"><img src="assets/icons/gellert.webp" width="68" alt="Gellert" title="Gellert"></a>
 <a href="#games"><img src="assets/icons/games.webp" width="68" alt="Games" title="Games"></a>
@@ -82,6 +83,16 @@
 
 <table>
 <tr>
+<td width="100%" valign="top">
+<a id="barazda" href="https://github.com/benedeksebok/barazda/releases/latest"><img src="assets/cards/barazda.webp" alt="Barázda – Farm simulator"></a>
+<p><b>Barázda</b><br>A farm simulator set in Hungarian landscapes, with changing seasons, crops, animals and a moving market.<br><sub>Windows, macOS</sub></p>
+<p><a href="https://github.com/benedeksebok/barazda/releases/latest"><img src="assets/buttons/download.webp" height="34" alt="Download Barázda"></a> <a href="https://github.com/benedeksebok/barazda"><img src="assets/buttons/source.webp" height="34" alt="Barázda source code"></a></p>
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
 <td width="50%" valign="top">
 <a id="north_and_south" href="https://github.com/benedeksebok/north_and_south/releases/latest"><img src="assets/cards/north_and_south.webp" alt="North &amp; South – Retro strategy"></a>
 <p><b>North &amp; South</b><br>A classic retro video game reimagined, with a campaign map, battles and a wagon chase.<br><sub>Windows, macOS</sub></p>
@@ -113,9 +124,9 @@
 <table>
 <tr>
 <td width="100%" valign="top">
-<a id="melyaram" href="https://benedeksebok.github.io/games/Melyaram/"><img src="assets/cards/melyaram.webp" alt="Mélyáram Pinball – Six-table pinball"></a>
-<p><b>Mélyáram Pinball</b><br>An original pinball game in the spirit of the 90s, with six themed tables, missions and multiball.<br><sub>Browser · Hungarian interface</sub></p>
-<p><a href="https://benedeksebok.github.io/games/Melyaram/"><img src="assets/buttons/play.webp" height="34" alt="Play Mélyáram Pinball in the browser"></a> <a href="https://github.com/benedeksebok/games"><img src="assets/buttons/source.webp" height="34" alt="Mélyáram Pinball source code"></a></p>
+<a id="melyaram" href="https://benedeksebok.github.io/games/Pinball%20Melyaram/"><img src="assets/cards/melyaram.webp" alt="Mélyáram Pinball – Six-table pinball"></a>
+<p><b>Mélyáram Pinball</b><br>An original pinball game in the spirit of the 90s, with six themed tables, missions and multiball.<br><sub>Browser</sub></p>
+<p><a href="https://benedeksebok.github.io/games/Pinball%20Melyaram/"><img src="assets/buttons/play.webp" height="34" alt="Play Mélyáram Pinball in the browser"></a> <a href="https://github.com/benedeksebok/games"><img src="assets/buttons/source.webp" height="34" alt="Mélyáram Pinball source code"></a></p>
 </td>
 </tr>
 </table>
