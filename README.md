@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-<a href="https://benedeksebok.github.io/projects/"><b>🌐 Visit the website: benedeksebok.github.io/projects</b></a>
+<a href="https://benedeksebok.github.io/projects/" target="_blank" rel="noopener"><b>🌐 Visit the website: benedeksebok.github.io/projects</b></a>
 </p>
 
 <p align="center">
