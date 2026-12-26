@@ -86,7 +86,7 @@
 <td width="100%" valign="top">
 <a id="barazda" href="https://github.com/benedeksebok/barazda/releases/latest"><img src="assets/cards/barazda.webp" alt="Barázda – Farm simulator"></a>
 <p><b>Barázda</b><br>A farm simulator set in Hungarian landscapes, with changing seasons, crops, animals and a moving market.<br><sub>Windows, macOS</sub></p>
-<p><a href="https://github.com/benedeksebok/barazda/releases/latest"><img src="assets/buttons/download.webp" height="34" alt="Download Barázda"></a> <a href="https://github.com/benedeksebok/barazda"><img src="assets/buttons/source.webp" height="34" alt="Barázda source code"></a></p>
+<p><a href="https://github.com/benedeksebok/barazda/releases/latest"><img src="assets/buttons/download.webp" height="34" alt="Download Barázda"></a> <a href="https://github.com/benedeksebok/barazda"><img src="assets/buttons/source.webp" height="34" alt="Barázda source code"></a> <a href="https://benedeksebok.github.io/barazda/"><img src="assets/buttons/website.webp" height="34" alt="Barázda website"></a></p>
 </td>
 </tr>
 </table>
