@@ -101,7 +101,7 @@
 <td id="gellert" width="50%" valign="top">
 <a href="https://github.com/benedeksebok/gellert/releases/latest"><img src="assets/cards/gellert.webp" alt="Gellert – Tank action game"></a>
 <p><b>Gellert</b><br>A tank battle for two players, or up to four on a local network.<br><sub>Windows, macOS</sub></p>
-<p><a href="https://github.com/benedeksebok/gellert/releases/latest"><img src="assets/buttons/download.webp" height="34" alt="Download Gellert"></a> <a href="https://github.com/benedeksebok/gellert"><img src="assets/buttons/source.webp" height="34" alt="Gellert source code"></a></p>
+<p><a href="https://github.com/benedeksebok/gellert/releases/latest"><img src="assets/buttons/download.webp" height="34" alt="Download Gellert"></a> <a href="https://github.com/benedeksebok/gellert"><img src="assets/buttons/source.webp" height="34" alt="Gellert source code"></a> <a href="https://benedeksebok.github.io/gellert/"><img src="assets/buttons/website.webp" height="34" alt="Gellert website"></a></p>
 </td>
 </tr>
 </table>
